@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(270deg, #ff4b2b, #1e3c72, #2a5298);
+  background-size: 600% 600%;
+  animation: gradientMove 12s ease infinite;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.circle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+#display {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-shadow: 0 0 15px rgba(0,255,200,0.8);
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+}
+
+.controls button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(45deg, #00b09b, #96c93d);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.controls button:nth-child(1) { background: linear-gradient(45deg, #ff416c, #ff4b2b); }
+.controls button:nth-child(2) { background: linear-gradient(45deg, #4776e6, #8e54e9); }
+.controls button:nth-child(3) { background: linear-gradient(45deg, #00c6ff, #0072ff); }
+
+.controls button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+.laps-panel {
+  width: 220px;
+  max-height: 200px;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: left;
+}
+
+.laps-panel h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 5px;
+}
+
+#laps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#laps li {
+  background: rgba(0,0,0,0.3);
+  margin: 5px 0;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-family: monospace;
+  color: #00ffcc;
+  font-size: 14px;
+}
